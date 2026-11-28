@@ -1,1 +1,23 @@
 # GITIGNORE
+# Ambiente virtual
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+tests/
+
+# IDE
+.vscode/
+.idea/
