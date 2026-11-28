@@ -1,0 +1,398 @@
+<!--
+    GERADOR DE ARQUIVO PARA IMPORTAÇÃO - FPO (FICHA DE PROGRAMAÇÃO ORÇAMENTÁRIA)
+
+    Feito por Miguel R. B. Reis - Estagiário na SMS de Lagoa da Prata (JUN/2025 - /2026) | Estudante de
+    Ciência da Computação (JAN/2025 - DEZ/2028)
+
+    Desenvolvido para automação do processo de geração de produção
+    ambulatorial, com objetivo de automatizar a atividade manual de digitação da Ficha
+    de Programação Orçamentária - Secretaria Municipal de Saúde de Lagoa da Prata.
+
+    Módulo Python Desktop - Idealizado em: 04/09/2026 | Concluído em: 09/09/2026
+    Módulo Web com Pyodide e Repositório Online no GitHub e código aberto - Idealizado em: 05/11/2026 | Aplicação Refatorada e concluída em: /11/2026
+-->
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Aprenda a usar o Gerador FPO e crie arquivos para importação na FPO a partir de relatórios BPAI e BPAC.">
+    <meta name="author" content="Miguel R. B. Reis">
+    
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#fafafa">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    
+    <meta name="twitter:card" content="summary">
+    
+    <link rel="icon" href="../assets/iconeGeradorFPO.png" type="image/png">
+    <title>Como utilizar | Gerador FPO</title>
+
+    <link rel="canonical" href="https://SEU-DOMINIO/pages/instructions.html">
+    <meta property="og:title" content="Tutorial: Como Gerar Arquivo FPO">
+    <meta property="og:description" content="Guia de utilização do Gerador FPO, desde a obtenção dos relatórios BPA até a importação no sistema.">
+    <meta property="og:url" content="https://SEU-DOMINIO/pages/instructions.html">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="../index.html" class="logo">
+                <span class="logo-name">GERADOR</span>
+                <img src="../assets/logoFPOAnimado.svg" alt="" width="54">
+            </a>
+
+            <nav class="header-nav" aria-label="Navegação principal">
+                <a href="../index.html">Gerador</a>
+                <a href="instructions.html" aria-current="page">Como utilizar</a>
+                <a href="privacy-policy.html">Privacidade</a>
+                <a href="https://sia.datasus.gov.br/principal/index.php" target="_blank" rel="noopener noreferrer">SIA/SUS</a>
+                <a href="https://github.com/MiguelReisB/Gerador-FPO" target="_blank" rel="noopener noreferrer" class="github-link" aria-label="GitHub">
+                    <img src="../assets/pics-icons/github.svg" alt="" width="24" height="24">
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <div class="guide-header">
+            <span class="eyebrow">Guia de utilização</span>
+            <h1>Do relatório do BPA à importação na FPO</h1>
+            <p>
+                Passo a passo ilustrado: gerar os relatórios no BPA, criar o arquivo
+                no Gerador FPO e importá-lo na FPO.
+            </p>
+
+            <div class="callout">
+                <strong>Nota</strong>
+                <p>
+                    Prefira relatórios do BPA de competências passadas. Assim, o teto financeiro
+                    da FPO parte de valores reais anteriores. Usar a competência atual é possível,
+                    mas não é o ideal, pois resulta em uma FPO retroativa.
+                </p>
+            </div>
+
+            <div class="callout warn">
+                <strong>Atenção</strong>
+                <p>
+                    O arquivo final não considera nem aplica os incrementos dos procedimentos, e emprega somente a quantidade realizada daquele procedimento. A própria aplicação da FPO fica encubida de realizar o cálculo do incremento sobre a quantidade informada pelo arquivo, ou seja, incrementos previamente cadastrados na FPO serão considerados pela FPO, e não pelo Gerador FPO. 
+                </p>
+            </div>
+
+            <div class="callout">
+                <strong>Versões utilizadas</strong>
+                <p>As imagens e instruções foram feitas com BPA 5.00 e FPO 3.07.</p>
+            </div>
+        </div>
+
+        <div class="guide-layout">
+
+            <nav class="guide-toc" aria-label="Neste guia">
+                <h2>Neste guia</h2>
+                <ol>
+                    <li><a href="#parte-bpa">1. Relatórios no BPA</a></li>
+                    <li><a href="#parte-gerador">2. Gerar o arquivo</a></li>
+                    <li><a href="#parte-fpo">3. Importar na FPO</a></li>
+                </ol>
+            </nav>
+
+            <div class="guide-content">
+
+                <!-- ======================= PARTE 1 ======================= -->
+                <section class="guide-part" id="parte-bpa">
+                    <h2><span>01</span>Relatórios no BPA</h2>
+
+                    <div class="guide-step">
+                        <p>Abra o sistema BPA.</p>
+                        <figure>
+                            <img src="../assets/pics-icons/1BPAAberto.png" alt="Aplicação BPA aberta">
+                            <caption>Figura I: Tela inicial do BPA</caption>
+                        </figure>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Clique na aba <strong>Relatórios</strong>, no topo da tela. Logo abaixo aparecem
+                            as opções <strong>Produção Individualizada</strong> e <strong>Produção Consolidada</strong>.
+                        </p>
+                        <figure>
+                            <img src="../assets/pics-icons/2AbaRelatorios.png" alt="Aba Relatórios do BPA">
+                            <caption>Figura II: Aba Relatórios do BPA</caption> 
+                        </figure>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Escolha uma das duas opções (Produção Individual ou Produção Consolidada) e selecione o CNES para o qual deseja gerar o arquivo.
+                            Mantenha <strong>TODOS</strong> para incluir todos os CNES que têm produção
+                            ambulatorial na competência.
+                        </p>
+                        <p>
+                            Deixe marcada a opção <strong>Arquivo padrão TXT</strong>. O Gerador FPO lê
+                            arquivos de texto (<code>.txt</code>).
+                        </p>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Tela de geração do relatório de <strong>Produção Individualizada</strong>
+                            com a opção TODOS: o relatório incluirá todos os CNES com produção individualizada.
+                        </p>
+                        <figure>
+                            <img src="../assets/pics-icons/3BpaIndividualizadoRelatorios.png" alt="Relatório BPA Individualizado">
+                            <caption>Figura III: Página de emissão de relatórios individualizados</caption>
+                        </figure>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Tela de geração do relatório de <strong>Produção Consolidada</strong>
+                            com a opção TODOS: o relatório incluirá todos os CNES com produção consolidada.
+                        </p>
+                        <figure>
+                            <img src="../assets/pics-icons/4BPAConsolidadoRelatorios.png" alt="Relatório BPA Consolidado">
+                            <caption>Figura IV: Página de emissão de relatórios consolidados</caption>
+                        </figure>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Clique em <strong>OK</strong> para exportar e escolha onde salvar o arquivo.
+                            <div class="callout">
+                                <strong>Dica:</strong>
+                                <p> Salve o arquivo na Área de Trabalho para encontrá-lo com facilidade depois.</p>
+                            </div>
+                        </p>
+
+                        <div class="callout warn">
+                            <strong>Atenção</strong>
+                            <p>
+                                Não altere o nome do arquivo ao exportar (mantenha <code>BPAI-REL</code>
+                                e <code>BPAC-REL</code>). Se quiser, renomeie somente depois de salvo.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======================= PARTE 2 ======================= -->
+                <section class="guide-part" id="parte-gerador">
+                    <h2><span>02</span>Gerar o arquivo</h2>
+
+                    <div class="guide-step">
+                        <p>
+                            Feche o BPA e abra o Gerador FPO. Pode ser o executável no computador
+                            ou esta versão para navegador que você está utilizando neste momento.
+                        </p>
+                        <figure>
+                            <img src="../assets/pics-icons/5GeradorAberto.png" alt="Gerador FPO aberto">
+                            <caption>Figura V: Tela inicial do Gerador FPO Desktop</caption>
+                        </figure>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Selecione o relatório da produção individualizada em <strong>BPA Individualizado</strong>
+                            e o da produção consolidada em <strong>BPA Consolidado</strong>. Se não foram
+                            renomeados, os nomes padrão são <code>BPAI-REL</code> e <code>BPAC-REL</code>.
+                        </p>
+
+                        <div class="callout warn">
+                            <strong>Validação dos arquivos</strong>
+                            <p>
+                                Se um arquivo não tiver o formato padrão de relatório do BPA, a aplicação
+                                avisa e não gera o arquivo para a FPO. Isso acontece, por exemplo, ao
+                                colocar o relatório individualizado no campo do consolidado (ou o
+                                contrário) ou ao selecionar um arquivo que não é relatório do BPA.
+                            </p>
+                        </div>
+
+                        <div class="callout">
+                            <strong>Combinações possíveis</strong>
+                            <p>É possível gerar o arquivo apenas com a produção individualizada, apenas com a consolidada ou com as duas. Exemplos:</p>
+                            <ul>
+                                <li>Os dois relatórios, com todos os CNES (opção TODOS no BPA).</li>
+                                <li>Um único relatório (individualizado ou consolidado), com todos os CNES.</li>
+                                <li>Os dois relatórios, de um mesmo CNES.</li>
+                                <li>Os dois relatórios, de CNES diferentes (um CNES para cada tipo de produção).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Digite a <strong>competência</strong> que constará no arquivo, sempre no formato
+                            <code>AAAAMM</code>: AAAA é o ano e MM é o mês.
+                        </p>
+
+                        <table class="example-table">
+                            <thead>
+                                <tr><th>Entrada</th><th>Resultado</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>202610</td><td>Válida: outubro de 2026</td></tr>
+                                <tr><td>202701</td><td>Válida: janeiro de 2027</td></tr>
+                                <tr><td>202613</td><td>Inválida: não existe mês 13</td></tr>
+                                <tr><td>202600</td><td>Inválida: não existe mês 0</td></tr>
+                                <tr><td>2027001 ou 20270</td><td>Inválida: a competência deve ter exatamente 6 dígitos</td></tr>
+                                <tr><td>abcd12</td><td>Inválida: não pode conter letras</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Em seguida, escolha ou digite o <strong>fator de ajuste</strong>. Ele é aplicado
+                            à quantidade de cada procedimento dos relatórios (competência anterior) para
+                            formar o teto financeiro da nova competência.
+                        </p>
+                        <p>Exemplo: o estabelecimento X realizou o procedimento Y 100 vezes.</p>
+
+                        <table class="example-table">
+                            <thead>
+                                <tr><th>Fator</th><th>Quantidade no arquivo</th><th>Observação</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>90%</td><td>90</td><td>Abaixo do realizado</td></tr>
+                                <tr><td>100%</td><td>100</td><td>FPO retroativa</td></tr>
+                                <tr><td>120%</td><td>120</td><td>Acima do realizado</td></tr>
+                                <tr><td>105,6%</td><td>106</td><td>Arredonda para cima a partir de ,5</td></tr>
+                                <tr><td>105,4%</td><td>105</td><td>Arredonda para baixo abaixo de ,5</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Com todos os campos preenchidos, a tela fica semelhante a esta:
+                        </p>
+                        <figure>
+                            <img src="../assets/pics-icons/6GeradorCamposPreenchidos.png" alt="Gerador FPO com os campos preenchidos">
+                            <caption>Figura VI: Tela do Gerador FPO com os campos preenchidos</caption>
+                        </figure>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>Clique em <strong>Gerar arquivo FPO</strong>.</p>
+                        <figure>
+                            <img src="../assets/pics-icons/7ArquivoGerado.png" alt="Arquivo gerado com sucesso no Gerador FPO">
+                            <caption>Figura VII: Arquivo gerado com sucesso no Gerador FPO</caption>
+                        </figure>
+                        <br>
+                        <p>O arquivo está pronto para ser importado na FPO.</p>
+                    </div>
+                </section>
+
+                <!-- ======================= PARTE 3 ======================= -->
+                <section class="guide-part" id="parte-fpo">
+                    <h2><span>03</span>Importar na FPO</h2>
+
+                    <div class="guide-step">
+                        <p>Abra a aplicação FPO.</p>
+                        <figure>
+                            <img src="../assets/pics-icons/8FPOAberto.png" alt="Aplicação FPO aberta">
+                            <caption>Figura VIII: Tela inicial da FPO</caption>
+                        </figure>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            No topo da tela, clique na aba <strong>PROGRAMAÇÃO</strong> e depois em
+                            <strong>IMPORTAR FPO</strong>.
+                        </p>
+                        <figure>
+                            <img src="../assets/pics-icons/9AbaProgramacao.png" alt="Menu Programação, opção Importar FPO">
+                            <caption>Figura IX: Menu Programação da FPO</caption>
+                        </figure>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>Na tela que abrir, busque o arquivo gerado anteriormente e selecione-o.</p>
+                        <figure>
+                            <img src="../assets/pics-icons/10SelecionarArquivoFPO.png" alt="Seleção do arquivo FPO">
+                            <caption>Figura X: Seleção do arquivo FPO</caption>
+                        </figure>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            O sistema lê o arquivo, verifica e realiza a consistência dos registros. Ao terminar,
+                            pede que sejam aplicados os filtros antes de importar.
+                        </p>
+                        <figure>
+                            <img src="../assets/pics-icons/11ArquivoSelecionado.png" alt="Arquivo FPO selecionado, aguardando filtros">
+                            <caption>Figura XI: Arquivo FPO selecionado, aguardando filtros</caption>
+                        </figure>
+
+                        <div class="callout">
+                            <strong>Filtros</strong>
+                            <p>Os filtros dependem de cada caso; não é necessário seguir exatamente as imagens. Preencha conforme a sua necessidade.</p>
+                            <ul>
+                                <li><strong>Estado:</strong> gestão estadual (requer a sigla da UF).</li>
+                                <li><strong>Reg Saúde:</strong> filtra pela Região de Saúde (requer o código da região).</li>
+                                <li><strong>Município:</strong> gestão municipal (requer o código IBGE).</li>
+                                <li><strong>CNES:</strong> gestão de um estabelecimento específico (requer o código CNES).</li>
+                                <li><strong>Todos:</strong> sem restrição.</li>
+                            </ul>
+                        </div>
+
+                        <div class="callout">
+                            <strong>Tipos de financiamento</strong>
+                            <p>Em "Selecione um ou mais tipos de financiamento", marque os que constam no arquivo gerado:</p>
+                            <ul>
+                                <li><strong>PAB:</strong> procedimentos da atenção básica.
+                                    <br>
+                                    <small>Observação: Desde julho de 2014 a programação do PAB/VISA
+                                        deixa de ser permitida na FPO. Portanto, procedimentos do PAB/VISA que aparecerem no arquivo gerado serão ignorados tanto pelo Gerador, quanto pela própria FPO. Se houver procedimentos desse tipo de financiamento, a FPO não será atualizada com esses dados, ou seja, não realizará a importação desses registros apenas, e solicitará a criação de um relatório contendo os procedimentos não importados. <a href="../../docs/ManualOperacionalSIASUS2016.pdf" target="_blank" rel="noopener noreferrer">Saiba mais.</a></small>
+                                </li>
+                                <li><strong>MAC:</strong> procedimentos de média e alta complexidade.</li>
+                                <li><strong>FAEC:</strong> procedimentos financiados pelo Fundo de Ações Estratégicas e Compensação.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="guide-step">
+                        <p>
+                            Clique em <strong>Aplicar Filtro</strong> e aguarde o processamento. Uma mensagem
+                            confirmará que os filtros foram aplicados.
+                            </p>
+                        <figure>
+                            <img src="../assets/pics-icons/12FiltrosAplicados.png" alt="Filtros de importação aplicados">
+                            <caption>Figura XII: Filtros de importação aplicados</caption>
+                        </figure>
+                        <br>
+                        <p> 
+                            Feche-a e clique em
+                            <strong>Importar</strong>, no canto inferior direito.
+                        </p></p>
+                    </div>
+
+                    <div class="guide-end">
+                        <p>
+                            <strong>Processo concluído.</strong> A FPO foi importada a partir do arquivo,
+                            sem necessidade de digitação manual.
+                        </p>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <span>Projeto desenvolvido com <span class="heart">💙</span> e mantido por <a href="https://miguelreis.is-a.dev" target="_blank" rel="noopener noreferrer">Miguel R. B. Reis</a></span>
+            <p>Gerador FPO · Projeto independente de automação</p>
+            <p><a href="../index.html">Voltar ao gerador</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
