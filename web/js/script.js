@@ -154,8 +154,8 @@ function inicializarAmbiente() {
     worker.postMessage({
         tipo: "INICIALIZAR",
         payload: {
-            urlInit: new URL("../core/__init__.py", window.location.href).href,
-            urlProcessamento: new URL("../core/processamento.py", window.location.href).href
+            urlInit: new URL("core/__init__.py", window.location.href).href,
+            urlProcessamento: new URL("core/processamento.py", window.location.href).href
         }
     });
 }
