@@ -33,3 +33,14 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+      - name: Prepare deployment files
+        run: |
+          mkdir -p public
+          cp -r web/. public/
+          cp -r core public/core
+          cp -r docs public/docs
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './public'
