@@ -20,10 +20,10 @@ O Gerador FPO automatiza a organização e a formatação das informações de p
 
 | Recurso | Acesso |
 |---|---|
-| **Gerador FPO Web** | [Acessar a ferramenta diretamente pelo navegador](https://XXX/) |
+| **Gerador FPO Web** | [Acessar a ferramenta diretamente pelo navegador](https://miguelreisb.github.io/Gerador-FPO-SIASUS/) |
 | **Gerador FPO Windows** | [Baixar executável do programa](https://XXX/) |
-| **Tutorial de utilização** | [Consultar intruções de uso](https://XXX/pages/instructions.html) |
-| **Política de Privacidade** | [Consultar a política de privacidade](https://XXX/pages/privacy-policy.html) |
+| **Tutorial de utilização** | [Consultar intruções de uso](https://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/instructions.html) |
+| **Política de Privacidade** | [Consultar a política de privacidade](https://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/privacy-policy.html) |
 
 ## Funcionalidades
 
@@ -38,7 +38,7 @@ O Gerador FPO automatiza a organização e a formatação das informações de p
 
 ## Como utilizar
 
-1. Acesse o [Gerador FPO](https://SEU-DOMINIO/).
+1. Acesse o [Gerador FPO](http://miguelreisb.github.io/Gerador-FPO-SIASUS/).
 2. Selecione pelo menos um relatório de origem (BPAI ou BPAC).
 3. Informe a competência desejada no formato AAAAMM.
 4. Selecione o fator de ajuste percentual.
@@ -46,7 +46,7 @@ O Gerador FPO automatiza a organização e a formatação das informações de p
 6. Após a conclusão do processamento, faça o download do arquivo gerado.
 7. Confira o resultado e realize os procedimentos de validação e importação no sistema FPO.
 
-Para instruções detalhadas, consulte o [Tutorial de Utilização](https://XXX/pages/instructions.html).
+Para instruções detalhadas, consulte o [Tutorial de Utilização](http://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/instructions.html).
 
 ## Download e instalação (Windows)
 
@@ -76,7 +76,7 @@ O processamento dos relatórios é realizado localmente no navegador do usuário
 
 Os arquivos selecionados são utilizados pelo próprio navegador durante a execução da ferramenta, sem necessidade de envio do conteúdo dos relatórios para um servidor externo.
 
-Para mais informações, consulte a [Política de Privacidade](https://XXX/pages/privacy-policy.html).
+Para mais informações, consulte a [Política de Privacidade](http://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/privacy-policy.html).
 
 ## Finalidade do fator de ajuste
 
@@ -112,12 +112,6 @@ Após a importação, o usuário deve obrigatoriamente conferir os resultados e 
 - **JavaScript:** integração entre a interface e o ambiente Python.
 - **HTML5 e CSS3:** estrutura e apresentação da interface.
 - **GitHub Pages:** hospedagem da versão web.
-
-## Documentação
-
-- [Abrir o Gerador FPO](https://SEU-DOMINIO/)
-- [Acessar o Tutorial de Utilização](https://SEU-DOMINIO/pages/instructions.html)
-- [Ler a Política de Privacidade](https://SEU-DOMINIO/pages/privacy-policy.html)
 
 ## Licença
 MIT - [Ver licença](LICENSE)
