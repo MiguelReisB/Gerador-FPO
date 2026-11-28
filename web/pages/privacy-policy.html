@@ -1,0 +1,288 @@
+<!--
+    GERADOR DE ARQUIVO PARA IMPORTAÇÃO - FPO (FICHA DE PROGRAMAÇÃO ORÇAMENTÁRIA)
+
+    Feito por Miguel R. B. Reis - Estagiário na SMS de Lagoa da Prata (JUN/2025 - /2026) | Estudante de
+    Ciência da Computação (JAN/2025 - DEZ/2028)
+
+    Desenvolvido para automação do processo de geração de produção
+    ambulatorial, com objetivo de automatizar a atividade manual de digitação da Ficha
+    de Programação Orçamentária - Secretaria Municipal de Saúde de Lagoa da Prata.
+
+    Módulo Python Desktop - Idealizado em: 04/09/2026 | Concluído em: 09/09/2026
+    Módulo Web com Pyodide e Repositório Online no GitHub e código aberto - Idealizado em: 05/11/2026 | Aplicação Refatorada e concluída em: /11/2026
+-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conheça as práticas de privacidade do Gerador FPO e entenda como os relatórios são processados localmente no navegador.">
+    <meta name="author" content="Miguel R. B. Reis">
+    
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#fafafa">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    
+    <meta name="twitter:card" content="summary">
+    
+    <link rel="icon" href="../assets/iconeGeradorFPO.png" type="image/png">
+    <title>Gerador FPO | Política de Privacidade</title>
+    
+    <link rel="canonical" href="https://SEU-DOMINIO/pages/privacy-policy.html">
+    <meta property="og:title" content="Política de Privacidade | Gerador FPO">
+    <meta property="og:description" content="Informações sobre processamento local, tratamento de arquivos e privacidade dos usuários do Gerador FPO.">
+    <meta property="og:url" content="https://SEU-DOMINIO/pages/privacy-policy.html">
+    
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="../index.html" class="logo">
+                <span class="logo-name">GERADOR</span>
+                <img src="../assets/logoFPOAnimado.svg" alt="" width="54">
+            </a>
+
+            <nav class="header-nav" aria-label="Navegação principal">
+                <a href="../index.html">Gerador</a>
+                <a href="instructions.html">Como Utilizar</a>
+                <a href="privacy-policy.html" aria-current="page">Privacidade</a>
+                <a href="https://sia.datasus.gov.br/principal/index.php" target="_blank" rel="noopener noreferrer">SIA/SUS</a>
+                <a href="https://github.com/MiguelReisB/Gerador-FPO" target="_blank" rel="noopener noreferrer" class="github-link" aria-label="GitHub">
+                    <img src="../assets/pics-icons/github.svg" alt="" width="24" height="24">
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <header class="guide-header">
+                <span class="eyebrow">Transparência e proteção de dados</span>
+                <h1>Política de Privacidade</h1>
+                <p>
+                    Esta política explica como o Gerador FPO lida
+                    com as informações utilizadas durante a geração de arquivos para
+                    importação na Ficha de Programação Orçamentária.
+                </p>
+                <p class="policy-meta">Última atualização: 26 de novembro de 2026.</p>
+            </header>
+
+            <div class="callout">
+                <strong>Resumo</strong>
+                <p>
+                    O processamento dos relatórios selecionados é realizado no próprio
+                    navegador, por meio do ambiente Python executado com Pyodide.
+                    A aplicação não possui uma funcionalidade própria de envio dos
+                    arquivos BPA ou dos dados extraídos para um servidor.
+                </p>
+            </div>
+
+            <div class="guide-layout policy-layout">
+                <aside class="guide-toc" aria-label="Índice da política">
+                    <h2>Nesta página</h2>
+                    <ol>
+                        <li><a href="#objetivo">1. Objetivo</a></li>
+                        <li><a href="#dados">2. Dados utilizados</a></li>
+                        <li><a href="#processamento">3. Processamento local</a></li>
+                        <li><a href="#armazenamento">4. Armazenamento e retenção</a></li>
+                        <li><a href="#terceiros">5. Serviços de terceiros</a></li>
+                        <li><a href="#responsabilidades">6. Responsabilidades do usuário</a></li>
+                        <li><a href="#alteracoes">7. Alterações</a></li>
+                    </ol>
+                </aside>
+
+                <div class="policy-content">
+                    <section class="policy-part" id="objetivo">
+                        <h2>1. Objetivo e abrangência</h2>
+                        <p>
+                            O Gerador FPO é uma ferramenta de apoio técnico destinada a
+                            automatizar a organização de informações de relatórios BPA
+                            e a geração de arquivos em formato compatível com a importação
+                            na FPO.
+                        </p>
+                        <p>
+                            Esta política descreve o tratamento de informações realizado
+                            pela versão Web da aplicação. Ela não substitui as normas,
+                            políticas ou orientações de segurança da informação dos órgãos
+                            e estabelecimentos que utilizam os dados de origem.
+                        </p>
+                    </section>
+
+                    <section class="policy-part" id="dados">
+                        <h2>2. Dados utilizados</h2>
+                        <p>
+                            Para executar sua função, a aplicação pode ler arquivos BPA
+                            selecionados pelo próprio usuário e utilizar informações
+                            necessárias à geração do arquivo de saída, como competência,
+                            CNES, códigos de procedimentos e quantidades.
+                        </p>
+                        <p>
+                            Relatórios de origem podem conter dados pessoais e, inclusive,
+                            dados pessoais sensíveis relacionados à saúde. A ferramenta
+                            não tem como finalidade identificar pacientes, criar cadastros
+                            individuais ou formar históricos pessoais. Ainda assim, a
+                            leitura e a utilização local de informações presentes nesses
+                            arquivos constituem operações de tratamento de dados.
+                        </p>
+                        <p>
+                            Por esse motivo, não se deve interpretar o processamento local
+                            como ausência de tratamento de dados pessoais ou como autorização
+                            para utilizar informações sem a devida permissão.
+                        </p>
+                    </section>
+
+                    <section class="policy-part" id="processamento">
+                        <h2>3. Privacidade e tratamento de dados</h2>
+                        <p>
+                            Na versão Web, o processamento é executado no ambiente do
+                            navegador do usuário, com a tecnologia <a href="https://pyodide.org/en/stable/" target="_blank" rel="noopener noreferrer">Pyodide</a>. Os arquivos
+                            selecionados são lidos localmente para que as operações de
+                            organização e geração sejam realizadas no próprio dispositivo.
+                        </p>
+                        <p>
+                            A versão desktop do Gerador FPO realiza todo o processamento dos relatórios localmente, no computador do usuário.
+                            <ul>
+                                <li>Leitura dos arquivos: os relatórios BPAI e BPAC selecionados são lidos diretamente do armazenamento local do computador.</li>
+                                <li>Processamento: os dados são tratados pela aplicação em memória, sem necessidade de envio para servidores externos.</li>
+                                <li>Geração do arquivo: o arquivo FPO resultante é salvo exclusivamente no local escolhido pelo usuário.</li>
+
+                                <li>Armazenamento: a aplicação não mantém uma cópia própria dos relatórios de origem nem realiza armazenamento remoto de seu conteúdo.</li>
+                            </ul>
+
+                            A aplicação não implementa mecanismos de transmissão dos relatórios, coleta de dados de utilização ou envio de informações pessoais para terceiros.
+                        </p>
+                        <p>
+                            A aplicação não disponibiliza uma rotina própria para transmitir
+                            o conteúdo dos relatórios, dados de pacientes ou resultados
+                            intermediários a um servidor para realizar esse processamento.
+                            O arquivo gerado é disponibilizado ao usuário para download.
+                        </p>
+                        <p>
+                            Isso não significa que a navegação na página seja completamente
+                            anônima: o serviço de hospedagem e os serviços necessários para
+                            carregar recursos da aplicação podem receber informações técnicas
+                            comuns de acesso, conforme suas próprias políticas.
+                        </p>
+                    </section>
+
+                    <section class="policy-part" id="armazenamento">
+                        <h2>4. Armazenamento e retenção</h2>
+                        <p>
+                            A aplicação não mantém uma base de dados própria para armazenar
+                            os relatórios enviados, os dados processados ou o histórico de
+                            operações. As informações utilizadas durante a execução ficam
+                            disponíveis temporariamente no contexto da sessão do navegador.
+                        </p>
+                        <p>
+                            Ao atualizar ou fechar a página, a aplicação deixa de manter
+                            acesso aos dados que estavam em uso naquela sessão. O navegador
+                            e o sistema operacional, entretanto, controlam a liberação de
+                            memória e o gerenciamento de arquivos baixados; por isso, não
+                            é possível garantir uma exclusão física imediata de todos os
+                            vestígios do dispositivo.
+                        </p>
+                        <p>
+                            O cache do navegador pode armazenar recursos estáticos da
+                            aplicação, como arquivos de código, estilos e bibliotecas.
+                            Ele não deve ser confundido com um mecanismo de armazenamento
+                            dos relatórios BPA. O arquivo de saída baixado permanece sob
+                            controle do usuário e deve ser gerenciado conforme as regras
+                            de segurança do seu ambiente de trabalho.
+                        </p>
+                    </section>
+
+                    <section class="policy-part" id="terceiros">
+                        <h2>5. Serviços de terceiros</h2>
+                        <p>
+                            A aplicação pode depender de bibliotecas e recursos externos
+                            para seu carregamento e funcionamento, incluindo a distribuição
+                            do ambiente Pyodide. A solicitação desses recursos pode gerar
+                            registros técnicos nos serviços responsáveis por disponibilizá-los.
+                        </p>
+                        <p>
+                            Esses serviços não são utilizados pela lógica da aplicação como
+                            destino para envio dos relatórios BPA ou dos dados extraídos.
+                            O tratamento de informações técnicas eventualmente realizado
+                            por provedores externos está sujeito às políticas desses
+                            respectivos serviços.
+                        </p>
+                    </section>
+
+                    <section class="policy-part" id="responsabilidades">
+                        <h2>6. Responsabilidades do usuário</h2>
+                        <p>
+                            O usuário deve utilizar somente arquivos aos quais tenha
+                            autorização de acesso e tratamento, observando as normas
+                            aplicáveis, especialmente as relacionadas à proteção de dados
+                            pessoais e ao sigilo das informações de saúde.
+                        </p>
+                        <ul>
+                            <li>
+                                Utilize a aplicação em dispositivo e navegador confiáveis,
+                                preferencialmente em ambiente institucional autorizado.
+                            </li>
+                            <li>
+                                Evite compartilhar arquivos de entrada ou de saída por
+                                canais não autorizados.
+                            </li>
+                            <li>
+                                Ao concluir o trabalho, gerencie os arquivos baixados e
+                                demais cópias conforme as regras de retenção e segurança
+                                do seu órgão ou estabelecimento.
+                            </li>
+                            <li>
+                                Confira os resultados gerados antes de utilizá-los em
+                                procedimentos oficiais.
+                            </li>
+                        </ul>
+
+                        <div class="callout warn">
+                            <strong>Importante</strong>
+                            <p>
+                                O Gerador FPO é um facilitador técnico de formatação e
+                                organização de informações. A conferência dos dados,
+                                a validação orçamentária e a aprovação junto ao gestor
+                                municipal ou estadual permanecem sob responsabilidade
+                                exclusiva do usuário e dos responsáveis competentes.
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="policy-part" id="alteracoes">
+                        <h2>7. Alterações nesta política</h2>
+                        <p>
+                            Esta política poderá ser atualizada caso ocorram mudanças
+                            relevantes na arquitetura, nas funcionalidades ou na forma
+                            de tratamento de informações pela aplicação. A data indicada
+                            no início da página identifica a versão mais recente publicada.
+                        </p>
+                    </section>
+
+                    <div class="guide-end">
+                        <strong>Compromisso de transparência</strong>
+                        <p>
+                            O Gerador FPO busca limitar o uso das informações ao necessário
+                            para sua finalidade técnica e evitar a coleta ou o armazenamento
+                            desnecessário de dados pelos componentes da própria aplicação.
+                        </p>
+                        <a class="policy-back" href="../index.html">Voltar à aplicação</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <span>Projeto desenvolvido com <span class="heart">💙</span> e mantido por <a href="https://miguelreis.is-a.dev" target="_blank" rel="noopener noreferrer">Miguel R. B. Reis</a></span>
+            <span>Gerador FPO · Projeto independente de automação</span>
+            <span>Política de Privacidade</span>
+        </div>
+    </footer>
+</body>
+</html>

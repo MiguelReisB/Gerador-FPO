@@ -21,3 +21,5 @@ tests/
 # IDE
 .vscode/
 .idea/
+
+requirements.txt

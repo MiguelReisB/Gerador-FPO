@@ -1,0 +1,243 @@
+<!--
+    GERADOR DE ARQUIVO PARA IMPORTAÇÃO - FPO (FICHA DE PROGRAMAÇÃO ORÇAMENTÁRIA)
+
+    Feito por Miguel R. B. Reis - Estagiário na SMS de Lagoa da Prata (JUN/2025 - /2026) | Estudante de
+    Ciência da Computação (JAN/2025 - DEZ/2028)
+
+    Desenvolvido para automação do processo de geração de produção
+    ambulatorial, com objetivo de automatizar a atividade manual de digitação da Ficha
+    de Programação Orçamentária - Secretaria Municipal de Saúde de Lagoa da Prata.
+
+    Módulo Python Desktop - Idealizado em: 04/09/2026 | Concluído em: 09/09/2026
+    Módulo Web com Pyodide e Repositório Online no GitHub e código aberto - Idealizado em: 05/11/2026 | Aplicação Refatorada e concluída em: /11/2026
+-->
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Gere arquivos para importação na FPO a partir de relatórios BPAI e BPAC.">
+    <meta name="author" content="Miguel R. B. Reis">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#fafafa">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="assets/iconeGeradorFPO.png" type="image/png">
+    <title>Gerador FPO | SIA/SUS</title>
+
+    <link rel="canonical" href="https://SEU-DOMINIO/">
+    <meta property="og:title" content="Gerador FPO | Gerar Arquivo FPO Online">
+    <meta property="og:description"
+        content="Gere arquivos FPO a partir de relatórios BPAI e BPAC, com processamento local no navegador.">
+    <meta property="og:url" content="https://SEU-DOMINIO/">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <img src="assets/logoFPOAnimado.svg" alt="Gerador FPO" class="loading-logo">
+
+            <p id="loading-message">
+                Aguarde. Ambiente de processamento sendo carregado...
+            </p>
+
+            <span id="loading-error" hidden>
+                Não foi possível inicializar o ambiente de processamento.
+                Atualize a página para tentar novamente.
+            </span>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-name">GERADOR</span>
+                <img src="assets/logoFPOAnimado.svg" alt="FPO" width="54" height="auto">
+
+            </a>
+
+            <nav class="header-nav" aria-label="Navegação principal">
+                <a href="index.html" aria-current="page">Gerador</a>
+                <a href="pages/instructions.html">Como utilizar</a>
+                <a href="pages/privacy-policy.html">Privacidade</a>
+                <a href="https://sia.datasus.gov.br/principal/index.php" target="_blank"
+                    rel="noopener noreferrer">SIA/SUS</a>
+                <a href="https://github.com/MiguelReisB/Gerador-FPO" target="_blank" rel="noopener noreferrer"
+                    class="github-link" aria-label="GitHub">
+                    <img src="assets/pics-icons/github.svg" alt="" width="24" height="24">
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+
+        <section class="intro">
+            <div class="intro-text">
+                <span class="eyebrow">Automação de processos</span>
+                <h1>Gerador de arquivos FPO</h1>
+                <p>
+                    Transforme os relatórios BPA Individualizado e Consolidado
+                    em um arquivo pronto para importação no sistema FPO.
+                </p>
+            </div>
+
+            <div class="privacy-notice">
+                <span>
+                    <svg class="lock" viewBox="0 0 40 48" width="30" height="38">
+                        <path class="shackle" d="M12 22 V16 a8 8 0 0 1 16 0 V22" fill="none" stroke="currentColor"
+                            stroke-width="4" stroke-linecap="round" />
+                        <rect x="8" y="22" width="24" height="20" rx="3" fill="currentColor" />
+                    </svg>
+                </span>
+                <strong>Processamento local</strong>
+                Os relatórios são processados no próprio navegador.
+                O conteúdo dos arquivos não é enviado a nenhum servidor. <a href="pages/privacy-policy.html">Saiba
+                    mais</a>.
+            </div>
+        </section>
+
+        <div id="status" class="status" role="status" aria-live="polite">
+            Inicializando ambiente de processamento...
+        </div>
+
+        <section class="generator-card">
+
+            <!-- ETAPA 01 -->
+            <div class="form-section">
+                <div class="section-heading">
+                    <span class="step-number">01</span>
+                    <h2>Relatórios de origem</h2>
+                    <p>Selecione pelo menos um relatório.</p>
+                </div>
+
+                <div class="section-fields">
+                    <div class="file-grid">
+
+                        <div class="field">
+                            <label for="arquivo-bpai">BPA Individualizado</label>
+                            <input type="file" id="arquivo-bpai" accept=".txt,.rel,.TXT,.REL">
+                            <small>Relatório BPAI-REL</small>
+                        </div>
+
+                        <div class="field">
+                            <label for="arquivo-bpac">BPA Consolidado</label>
+                            <input type="file" id="arquivo-bpac" accept=".txt,.rel,.TXT,.REL">
+                            <small>Relatório BPAC-REL</small>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ETAPA 02 -->
+            <div class="form-section">
+                <div class="section-heading">
+                    <span class="step-number">02</span>
+                    <h2>Configurações de saída</h2>
+                    <p>Informe a competência e o fator de ajuste.</p>
+                </div>
+
+                <div class="section-fields">
+
+                    <div class="field competencia-field">
+                        <label for="competencia">Competência (AAAAMM)</label>
+                        <input type="text" id="competencia" placeholder="202611" maxlength="6" inputmode="numeric"
+                            autocomplete="off">
+                        <small>AAAA é o ano e MM é o mês.</small>
+                    </div>
+
+                    <div class="field fator-field">
+                        <span class="field-label">Fator de ajuste (%)</span>
+
+                        <div class="fator-options">
+                            <button type="button" class="btn-fator" data-fator="50">50%</button>
+                            <button type="button" class="btn-fator" data-fator="75">75%</button>
+                            <button type="button" class="btn-fator" data-fator="80">80%</button>
+                            <button type="button" class="btn-fator" data-fator="90">90%</button>
+                            <button type="button" class="btn-fator" data-fator="95">95%</button>
+                            <button type="button" class="btn-fator selecionado" data-fator="100">100%</button>
+                            <button type="button" class="btn-fator" data-fator="110">110%</button>
+                            <button type="button" class="btn-fator" data-fator="125">125%</button>
+                            <button type="button" class="btn-fator" data-fator="150">150%</button>
+                        </div>
+
+                        <div class="fator-custom">
+                            <label for="fator-ajuste">Ou informe outro percentual</label>
+                            <input type="number" id="fator-ajuste" min="0" step="any" value="100" inputmode="decimal">
+                            <small>Use 100% para manter as quantidades originais.</small>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- AÇÃO -->
+            <div class="form-actions">
+                <button id="btn-gerar" class="btn-primary" disabled>
+                    <span>Gerar arquivo FPO</span>
+                    <span aria-hidden="true">→</span>
+                </button>
+
+                <section id="resultado" class="result-card" hidden>
+
+                    <div class="result-heading">
+                        <h3>Arquivo gerado com sucesso</h3>
+                        <p>O processamento foi concluído.</p>
+                    </div>
+
+                    <div class="result-stats">
+                        <div class="stat">
+                            <span>Estabelecimentos (CNES)</span>
+                            <strong id="total-cnes">0</strong>
+                        </div>
+
+                        <div class="stat">
+                            <span>Registros FPO</span>
+                            <strong id="total-registros">0</strong>
+                        </div>
+                    </div>
+
+                    <button id="btn-download" class="btn-download">
+                        Baixar arquivo FPO
+                    </button>
+
+                </section>
+            </div>
+
+        </section>
+
+        <aside class="help-section">
+            <div>
+                <h2>Dúvidas sobre como utilizar?</h2>
+                <p>O guia ilustrado cobre desde o relatório no BPA até a importação na FPO.</p>
+            </div>
+            <a class="help-link" href="pages/instructions.html">Abrir guia de utilização ↗</a>
+        </aside>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <span>Projeto desenvolvido com <span class="heart">💙</span> e mantido por <a
+                    href="https://miguelreis.is-a.dev" target="_blank" rel="noopener noreferrer">Miguel R. B.
+                    Reis</a></span>
+            <p>Gerador FPO · Projeto independente de automação</p>
+            <p>Processamento executado localmente no navegador.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
