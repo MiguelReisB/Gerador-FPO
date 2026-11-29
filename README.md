@@ -1,8 +1,5 @@
 <div align="center">
-<img src="web/assets/logoGeradorFPOWhiteNoBG.png" 
-     srcset="assets/logoGeradorFPOBlackNoBG.png 1x (prefers-color-scheme: light), 
-            assets/logoGeradorFPOWhiteNoBG.png  1x (prefers-color-scheme: dark)" 
-     alt="Logo Gerador FPO - SIA/SUS" width="800" height="auto">
+<img src="web/assets/logoGeradorFPOBlackNoBG.png" alt="Logo Gerador FPO - SIA/SUS" width="800" height="auto">
 </div>
 
 <h1 align="center">Gerador FPO - SIA / SUS</h1>
