@@ -150,12 +150,13 @@ function inicializarAmbiente() {
         loadingError.hidden = false;
     };
 
-    // Resolve URLs absolutas para evitar problemas de caminho relativo no Worker
+    const baseCore = window.location.pathname.includes("/web/") ? "../core" : "core";
+
     worker.postMessage({
         tipo: "INICIALIZAR",
         payload: {
-            urlInit: new URL("core/__init__.py", window.location.href).href,
-            urlProcessamento: new URL("core/processamento.py", window.location.href).href
+            urlInit: new URL(`${baseCore}/__init__.py`, window.location.href).href,
+            urlProcessamento: new URL(`${baseCore}/processamento.py`, window.location.href).href
         }
     });
 }

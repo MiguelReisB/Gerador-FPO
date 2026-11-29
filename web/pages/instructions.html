@@ -12,55 +12,43 @@
     Módulo Web com Pyodide e Repositório Online no GitHub e código aberto - Idealizado em: 05/11/2026 | Aplicação Refatorada e concluída em: /11/2026
 -->
 <!DOCTYPE html>
-
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
     <meta name="description" content="Aprenda a usar o Gerador FPO e crie arquivos para importação na FPO a partir de relatórios BPAI e BPAC.">
     <meta name="author" content="Miguel R. B. Reis">
-    
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#fafafa">
-    
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
-    
     <meta name="twitter:card" content="summary">
-    
     <link rel="icon" href="../assets/iconeGeradorFPO.png" type="image/png">
     <title>Como utilizar | Gerador FPO</title>
-
     <link rel="canonical" href="https://miguelreisb.github.io/Gerador-FPO-SIASUS//pages/instructions.html">
     <meta property="og:title" content="Tutorial: Como Gerar Arquivo FPO">
     <meta property="og:description" content="Guia de utilização do Gerador FPO, desde a obtenção dos relatórios BPA até a importação no sistema.">
     <meta property="og:url" content="https://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/instructions.html">
-
     <link rel="stylesheet" href="../style.css">
 </head>
-
 <body>
-
     <header class="header">
         <div class="container header-content">
-            <a href="../index.html" class="logo">
+            <a href="../index.html" class="logo" title="Gerador FPO">
                 <span class="logo-name">GERADOR</span>
                 <img src="../assets/logoFPOAnimado.svg" alt="" width="54">
             </a>
-
             <nav class="header-nav" aria-label="Navegação principal">
-                <a href="../index.html">Gerador</a>
-                <a href="instructions.html" aria-current="page">Como utilizar</a>
-                <a href="privacy-policy.html">Privacidade</a>
-                <a href="https://sia.datasus.gov.br/principal/index.php" target="_blank" rel="noopener noreferrer">SIA/SUS</a>
-                <a href="https://github.com/MiguelReisB/Gerador-FPO-SIASUS" target="_blank" rel="noopener noreferrer" class="github-link" aria-label="GitHub">
+                <a href="../index.html" title="Gerador FPO">Gerador</a>
+                <a href="instructions.html" aria-current="page" title="Instruções de uso">Como utilizar</a>
+                <a href="privacy-policy.html" title="Política de privacidade">Privacidade</a>
+                <a href="https://sia.datasus.gov.br/principal/index.php" target="_blank" rel="noopener noreferrer" title="Site oficial SIA/SUS">SIA/SUS</a>
+                <a href="https://github.com/MiguelReisB/Gerador-FPO-SIASUS" target="_blank" rel="noopener noreferrer" class="github-link" aria-label="GitHub" title="Documentação e código-fonte">
                     <img src="../assets/pics-icons/github.svg" alt="" width="24" height="24">
                 </a>
             </nav>
         </div>
     </header>
-
     <main class="container main-content">
         <div class="guide-header">
             <span class="eyebrow">Guia de utilização</span>
@@ -69,7 +57,6 @@
                 Passo a passo ilustrado: gerar os relatórios no BPA, criar o arquivo
                 no Gerador FPO e importá-lo na FPO.
             </p>
-
             <div class="callout">
                 <strong>Nota</strong>
                 <p>
@@ -78,22 +65,18 @@
                     mas não é o ideal, pois resulta em uma FPO retroativa.
                 </p>
             </div>
-
             <div class="callout warn">
                 <strong>Atenção</strong>
                 <p>
                     O arquivo final não considera nem aplica os incrementos dos procedimentos, e emprega somente a quantidade realizada daquele procedimento. A própria aplicação da FPO fica encubida de realizar o cálculo do incremento sobre a quantidade informada pelo arquivo, ou seja, incrementos previamente cadastrados na FPO serão considerados pela FPO, e não pelo Gerador FPO. 
                 </p>
             </div>
-
             <div class="callout">
                 <strong>Versões utilizadas</strong>
                 <p>As imagens e instruções foram feitas com BPA 5.00 e FPO 3.07.</p>
             </div>
         </div>
-
         <div class="guide-layout">
-
             <nav class="guide-toc" aria-label="Neste guia">
                 <h2>Neste guia</h2>
                 <ol>
@@ -102,13 +85,10 @@
                     <li><a href="#parte-fpo">3. Importar na FPO</a></li>
                 </ol>
             </nav>
-
             <div class="guide-content">
-
-                <!-- ======================= PARTE 1 ======================= -->
+                <!-- PARTE 1 -->
                 <section class="guide-part" id="parte-bpa">
                     <h2><span>01</span>Relatórios no BPA</h2>
-
                     <div class="guide-step">
                         <p>Abra o sistema BPA.</p>
                         <figure>
@@ -116,7 +96,6 @@
                             <caption>Figura I: Tela inicial do BPA</caption>
                         </figure>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Clique na aba <strong>Relatórios</strong>, no topo da tela. Logo abaixo aparecem
@@ -127,7 +106,6 @@
                             <caption>Figura II: Aba Relatórios do BPA</caption> 
                         </figure>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Escolha uma das duas opções (Produção Individual ou Produção Consolidada) e selecione o CNES para o qual deseja gerar o arquivo.
@@ -139,7 +117,6 @@
                             arquivos de texto (<code>.txt</code>).
                         </p>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Tela de geração do relatório de <strong>Produção Individualizada</strong>
@@ -150,7 +127,6 @@
                             <caption>Figura III: Página de emissão de relatórios individualizados</caption>
                         </figure>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Tela de geração do relatório de <strong>Produção Consolidada</strong>
@@ -161,7 +137,6 @@
                             <caption>Figura IV: Página de emissão de relatórios consolidados</caption>
                         </figure>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Clique em <strong>OK</strong> para exportar e escolha onde salvar o arquivo.
@@ -170,7 +145,6 @@
                                 <p> Salve o arquivo na Área de Trabalho para encontrá-lo com facilidade depois.</p>
                             </div>
                         </p>
-
                         <div class="callout warn">
                             <strong>Atenção</strong>
                             <p>
@@ -180,11 +154,9 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- ======================= PARTE 2 ======================= -->
+                <!-- PARTE 2 -->
                 <section class="guide-part" id="parte-gerador">
                     <h2><span>02</span>Gerar o arquivo</h2>
-
                     <div class="guide-step">
                         <p>
                             Feche o BPA e abra o Gerador FPO. Pode ser o executável no computador
@@ -195,14 +167,12 @@
                             <caption>Figura V: Tela inicial do Gerador FPO Desktop</caption>
                         </figure>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Selecione o relatório da produção individualizada em <strong>BPA Individualizado</strong>
                             e o da produção consolidada em <strong>BPA Consolidado</strong>. Se não foram
                             renomeados, os nomes padrão são <code>BPAI-REL</code> e <code>BPAC-REL</code>.
                         </p>
-
                         <div class="callout warn">
                             <strong>Validação dos arquivos</strong>
                             <p>
@@ -212,7 +182,6 @@
                                 contrário) ou ao selecionar um arquivo que não é relatório do BPA.
                             </p>
                         </div>
-
                         <div class="callout">
                             <strong>Combinações possíveis</strong>
                             <p>É possível gerar o arquivo apenas com a produção individualizada, apenas com a consolidada ou com as duas. Exemplos:</p>
@@ -224,13 +193,11 @@
                             </ul>
                         </div>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Digite a <strong>competência</strong> que constará no arquivo, sempre no formato
                             <code>AAAAMM</code>: AAAA é o ano e MM é o mês.
                         </p>
-
                         <table class="example-table">
                             <thead>
                                 <tr><th>Entrada</th><th>Resultado</th></tr>
@@ -245,7 +212,6 @@
                             </tbody>
                         </table>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Em seguida, escolha ou digite o <strong>fator de ajuste</strong>. Ele é aplicado
@@ -253,7 +219,6 @@
                             formar o teto financeiro da nova competência.
                         </p>
                         <p>Exemplo: o estabelecimento X realizou o procedimento Y 100 vezes.</p>
-
                         <table class="example-table">
                             <thead>
                                 <tr><th>Fator</th><th>Quantidade no arquivo</th><th>Observação</th></tr>
@@ -267,7 +232,6 @@
                             </tbody>
                         </table>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Com todos os campos preenchidos, a tela fica semelhante a esta:
@@ -277,7 +241,6 @@
                             <caption>Figura VI: Tela do Gerador FPO com os campos preenchidos</caption>
                         </figure>
                     </div>
-
                     <div class="guide-step">
                         <p>Clique em <strong>Gerar arquivo FPO</strong>.</p>
                         <figure>
@@ -288,11 +251,9 @@
                         <p>O arquivo está pronto para ser importado na FPO.</p>
                     </div>
                 </section>
-
-                <!-- ======================= PARTE 3 ======================= -->
+                <!-- PARTE 3 -->
                 <section class="guide-part" id="parte-fpo">
                     <h2><span>03</span>Importar na FPO</h2>
-
                     <div class="guide-step">
                         <p>Abra a aplicação FPO.</p>
                         <figure>
@@ -300,7 +261,6 @@
                             <caption>Figura VIII: Tela inicial da FPO</caption>
                         </figure>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             No topo da tela, clique na aba <strong>PROGRAMAÇÃO</strong> e depois em
@@ -311,7 +271,6 @@
                             <caption>Figura IX: Menu Programação da FPO</caption>
                         </figure>
                     </div>
-
                     <div class="guide-step">
                         <p>Na tela que abrir, busque o arquivo gerado anteriormente e selecione-o.</p>
                         <figure>
@@ -319,7 +278,6 @@
                             <caption>Figura X: Seleção do arquivo FPO</caption>
                         </figure>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             O sistema lê o arquivo, verifica e realiza a consistência dos registros. Ao terminar,
@@ -329,7 +287,6 @@
                             <img src="../assets/pics-icons/11ArquivoSelecionado.png" alt="Arquivo FPO selecionado, aguardando filtros">
                             <caption>Figura XI: Arquivo FPO selecionado, aguardando filtros</caption>
                         </figure>
-
                         <div class="callout">
                             <strong>Filtros</strong>
                             <p>Os filtros dependem de cada caso; não é necessário seguir exatamente as imagens. Preencha conforme a sua necessidade.</p>
@@ -341,7 +298,6 @@
                                 <li><strong>Todos:</strong> sem restrição.</li>
                             </ul>
                         </div>
-
                         <div class="callout">
                             <strong>Tipos de financiamento</strong>
                             <p>Em "Selecione um ou mais tipos de financiamento", marque os que constam no arquivo gerado:</p>
@@ -356,7 +312,6 @@
                             </ul>
                         </div>
                     </div>
-
                     <div class="guide-step">
                         <p>
                             Clique em <strong>Aplicar Filtro</strong> e aguarde o processamento. Uma mensagem
@@ -372,7 +327,6 @@
                             <strong>Importar</strong>, no canto inferior direito.
                         </p></p>
                     </div>
-
                     <div class="guide-end">
                         <p>
                             <strong>Processo concluído.</strong> A FPO foi importada a partir do arquivo,
@@ -380,12 +334,9 @@
                         </p>
                     </div>
                 </section>
-
             </div>
         </div>
-
     </main>
-
     <footer class="footer">
         <div class="container">
             <span>Projeto desenvolvido com <span class="heart">💙</span> e mantido por <a href="https://miguelreis.is-a.dev" target="_blank" rel="noopener noreferrer">Miguel R. B. Reis</a></span>
@@ -393,6 +344,5 @@
             <p><a href="../index.html">Voltar ao gerador</a></p>
         </div>
     </footer>
-
 </body>
 </html>
