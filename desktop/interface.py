@@ -36,7 +36,7 @@ def iniciar_interface():
     janela = tk.Tk()
     janela.title("Gerador de Arquivos para Importação FPO - SIA/SUS")
     janela.geometry("620x680")
-    janela.minsize(350, 620)
+    janela.minsize(350, 630)
     fator_ajuste = tk.StringVar(value="100")
 
 # -------------------------------------------
@@ -423,7 +423,7 @@ def iniciar_interface():
     )
     lbl_resumo_arquivo.grid(row=2, column=1, sticky="w", padx=10)
 
-    # Rodapé: links institucionais e documentação
+    # Rodapé
     ttk.Separator(janela, orient="horizontal").pack(
         side="bottom", fill="x", padx=15
     )
@@ -451,7 +451,7 @@ def iniciar_interface():
 
     ttk.Label(
             frame_footer,
-            text="Gerador FPO - versão 1.0",
+            text="Versão 1.0    |   Viva o SUS  ",
             font=fonte_status,
         ).pack(side="right", anchor="w")
 
