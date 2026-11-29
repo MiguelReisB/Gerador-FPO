@@ -3,10 +3,6 @@
   <style>
     .ink { fill: #000; }
 
-    @media (prefers-color-scheme: dark) {
-        .ink { fill: #fff; }
-    }
-
     .gear {
       transform-box: view-box;
       transform-origin: 831.6px 210.8px; /* centro da engrenagem */
