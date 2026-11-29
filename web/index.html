@@ -12,77 +12,59 @@
     Módulo Web com Pyodide e Repositório Online no GitHub e código aberto - Idealizado em: 05/11/2026 | Aplicação Refatorada e concluída em: /11/2026
 -->
 <!DOCTYPE html>
-
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="Gere arquivos para importação na FPO a partir de relatórios BPAI e BPAC.">
     <meta name="author" content="Miguel R. B. Reis">
-
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#fafafa">
-
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
-
     <meta name="twitter:card" content="summary">
-
     <link rel="icon" href="assets/iconeGeradorFPO.png" type="image/png">
     <title>Gerador FPO | SIA/SUS</title>
-
     <link rel="canonical" href="https://miguelreisb.github.io/Gerador-FPO-SIASUS/">
     <meta property="og:title" content="Gerador FPO | Gerar Arquivo FPO Online">
-    <meta property="og:description"
-        content="Gere arquivos FPO a partir de relatórios BPAI e BPAC, com processamento local no navegador.">
+    <meta property="og:description" content="Gere arquivos FPO a partir de relatórios BPAI e BPAC, com processamento local no navegador.">
     <meta property="og:url" content="https://miguelreisb.github.io/Gerador-FPO-SIASUS/">
-
     <link rel="stylesheet" href="style.css">
     <script src="js/script.js" defer></script>
 </head>
-
 <body>
     <div id="loading-screen" class="loading-screen">
         <div class="loading-content">
             <img src="assets/logoFPOAnimado.svg" alt="Gerador FPO" class="loading-logo">
-
             <p id="loading-message">
                 Aguarde. Ambiente de processamento sendo carregado...
             </p>
-
             <span id="loading-error" hidden>
                 Não foi possível inicializar o ambiente de processamento.
                 Atualize a página para tentar novamente.
             </span>
         </div>
     </div>
-
     <header class="header">
         <div class="container header-content">
-            <a href="index.html" class="logo">
+            <a href="index.html" class="logo" title="Gerador FPO">
                 <span class="logo-name">GERADOR</span>
                 <img src="assets/logoFPOAnimado.svg" alt="FPO" width="54" height="auto">
-
             </a>
-
             <nav class="header-nav" aria-label="Navegação principal">
-                <a href="index.html" aria-current="page">Gerador</a>
-                <a href="pages/instructions.html">Como utilizar</a>
-                <a href="pages/privacy-policy.html">Privacidade</a>
+                <a href="index.html" aria-current="page" title="Gerador FPO">Gerador</a>
+                <a href="pages/instructions.html" title="Instruções de uso">Como utilizar</a>
+                <a href="pages/privacy-policy.html" title="Política de Privacidade">Privacidade</a>
                 <a href="https://sia.datasus.gov.br/principal/index.php" target="_blank"
-                    rel="noopener noreferrer">SIA/SUS</a>
+                    rel="noopener noreferrer" title="Site oficial do SIA/SUS">SIA/SUS</a>
                 <a href="https://github.com/MiguelReisB/Gerador-FPO-SIASUS" target="_blank" rel="noopener noreferrer"
-                    class="github-link" aria-label="GitHub">
+                    class="github-link" aria-label="GitHub" title="Documentação e código-fonte">
                     <img src="assets/pics-icons/github.svg" alt="" width="24" height="24">
                 </a>
             </nav>
         </div>
     </header>
-
     <main class="container main-content">
-
         <section class="intro">
             <div class="intro-text">
                 <span class="eyebrow">Automação de processos</span>
@@ -92,7 +74,6 @@
                     em um arquivo pronto para importação no sistema FPO.
                 </p>
             </div>
-
             <div class="privacy-notice">
                 <span>
                     <svg class="lock" viewBox="0 0 40 48" width="30" height="38">
@@ -107,13 +88,10 @@
                     mais</a>.
             </div>
         </section>
-
         <div id="status" class="status" role="status" aria-live="polite">
             Inicializando ambiente de processamento...
         </div>
-
         <section class="generator-card">
-
             <!-- ETAPA 01 -->
             <div class="form-section">
                 <div class="section-heading">
@@ -121,26 +99,21 @@
                     <h2>Relatórios de origem</h2>
                     <p>Selecione pelo menos um relatório.</p>
                 </div>
-
                 <div class="section-fields">
                     <div class="file-grid">
-
                         <div class="field">
                             <label for="arquivo-bpai">BPA Individualizado</label>
                             <input type="file" id="arquivo-bpai" accept=".txt,.rel,.TXT,.REL">
                             <small>Relatório BPAI-REL</small>
                         </div>
-
                         <div class="field">
                             <label for="arquivo-bpac">BPA Consolidado</label>
                             <input type="file" id="arquivo-bpac" accept=".txt,.rel,.TXT,.REL">
                             <small>Relatório BPAC-REL</small>
                         </div>
-
                     </div>
                 </div>
             </div>
-
             <!-- ETAPA 02 -->
             <div class="form-section">
                 <div class="section-heading">
@@ -148,19 +121,15 @@
                     <h2>Configurações de saída</h2>
                     <p>Informe a competência e o fator de ajuste.</p>
                 </div>
-
                 <div class="section-fields">
-
                     <div class="field competencia-field">
                         <label for="competencia">Competência (AAAAMM)</label>
                         <input type="text" id="competencia" placeholder="202611" maxlength="6" inputmode="numeric"
                             autocomplete="off">
                         <small>AAAA é o ano e MM é o mês.</small>
                     </div>
-
                     <div class="field fator-field">
                         <span class="field-label">Fator de ajuste (%)</span>
-
                         <div class="fator-options">
                             <button type="button" class="btn-fator" data-fator="50">50%</button>
                             <button type="button" class="btn-fator" data-fator="75">75%</button>
@@ -172,52 +141,41 @@
                             <button type="button" class="btn-fator" data-fator="125">125%</button>
                             <button type="button" class="btn-fator" data-fator="150">150%</button>
                         </div>
-
                         <div class="fator-custom">
                             <label for="fator-ajuste">Ou informe outro percentual</label>
                             <input type="number" id="fator-ajuste" min="0" step="any" value="100" inputmode="decimal">
                             <small>Use 100% para manter as quantidades originais.</small>
                         </div>
                     </div>
-
                 </div>
             </div>
-
             <!-- AÇÃO -->
             <div class="form-actions">
                 <button id="btn-gerar" class="btn-primary" disabled>
                     <span>Gerar arquivo FPO</span>
                     <span aria-hidden="true">→</span>
                 </button>
-
                 <section id="resultado" class="result-card" hidden>
-
                     <div class="result-heading">
                         <h3>Arquivo gerado com sucesso</h3>
                         <p>O processamento foi concluído.</p>
                     </div>
-
                     <div class="result-stats">
                         <div class="stat">
                             <span>Estabelecimentos (CNES)</span>
                             <strong id="total-cnes">0</strong>
                         </div>
-
                         <div class="stat">
                             <span>Registros FPO</span>
                             <strong id="total-registros">0</strong>
                         </div>
                     </div>
-
                     <button id="btn-download" class="btn-download">
                         Baixar arquivo FPO
                     </button>
-
                 </section>
             </div>
-
         </section>
-
         <aside class="help-section">
             <div>
                 <h2>Dúvidas sobre como utilizar?</h2>
@@ -225,9 +183,7 @@
             </div>
             <a class="help-link" href="pages/instructions.html">Abrir guia de utilização ↗</a>
         </aside>
-
     </main>
-
     <footer class="footer">
         <div class="container">
             <span>Projeto desenvolvido com <span class="heart">💙</span> e mantido por <a
