@@ -17,8 +17,8 @@ import re
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk, font
 
-URL_TUTORIAL = ""
-URL_PRIVACIDADE = ""
+URL_TUTORIAL = "https://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/instructions.html"
+URL_PRIVACIDADE = "https://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/privacy-policy.html"
 URL_SITE = "https://miguelreis.is-a.dev/"
 URL_GITHUB = "https://github.com/MiguelReisB/Gerador-FPO"
 
@@ -34,9 +34,10 @@ from main import (
 #Inicia a interface
 def iniciar_interface():
     janela = tk.Tk()
+    janela.eval('tk::PlaceWindow . center')
     janela.title("Gerador de Arquivos para Importação FPO - SIA/SUS")
-    janela.geometry("620x680")
-    janela.minsize(350, 620)
+    janela.geometry("650x800")
+    janela.minsize(350, 630)
     fator_ajuste = tk.StringVar(value="100")
 
 # -------------------------------------------
@@ -44,14 +45,11 @@ def iniciar_interface():
 
     estilo = ttk.Style()
 
-    # Usa um tema mais adequado ao Windows quando disponível
     if "vista" in estilo.theme_names():
         estilo.theme_use("vista")
 
-    # Fonte padrão da interface
     fonte_padrao = "Segoe UI"
 
-    # Configurações das fontes
     fonte_normal = font.Font(
         family=fonte_padrao,
         size=9
@@ -195,7 +193,6 @@ def iniciar_interface():
                 destino, competencia, producoes
             )
 
-            # Atualiza o Resumo Visual na Janela
             total_cnes = len(producoes)
             lbl_resumo_cnes.config(text=str(total_cnes))
             lbl_resumo_registros.config(text=str(quantidade_registros))
@@ -427,12 +424,12 @@ def iniciar_interface():
     )
     lbl_resumo_arquivo.grid(row=2, column=1, sticky="w", padx=10)
 
-    # Rodapé: links institucionais e documentação
+    # Rodapé
     ttk.Separator(janela, orient="horizontal").pack(
         side="bottom", fill="x", padx=15
     )
 
-    frame_footer = ttk.Frame(janela, padding=(10, 8))
+    frame_footer = ttk.Frame(janela, padding=(5, 4))
     frame_footer.pack(side="bottom", fill="x")
 
     ttk.Button(
@@ -449,9 +446,15 @@ def iniciar_interface():
 
     ttk.Button(
         frame_footer,
-        text="GitHub",
+        text="Código Fonte",
         command=lambda: abrir_link(URL_GITHUB)
     ).pack(side="left", padx=5)
+
+    ttk.Label(
+            frame_footer,
+            text="Versão 1.0    |   Viva o SUS  ",
+            font=fonte_status,
+        ).pack(side="right", anchor="w")
 
     janela.mainloop()
 
