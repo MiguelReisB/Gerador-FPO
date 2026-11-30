@@ -7,8 +7,6 @@
 *Digitação manual das Fichas de Programação Orçamentária para cada estabelecimento individualmente?*
 **Nunca mais!**
 
-# Gerador FPO
-
 **Ferramenta independente para automação da formatação de arquivos de importação da Ficha de Programação Orçamentária (FPO), a partir de relatórios de produção ambulatorial BPAI e BPAC.**
 
 O Gerador FPO automatiza a organização e a formatação das informações de produção ambulatorial, facilitando a preparação dos arquivos utilizados no processo de importação para o sistema FPO.
@@ -18,7 +16,7 @@ O Gerador FPO automatiza a organização e a formatação das informações de p
 | Recurso | Acesso |
 |---|---|
 | **Gerador FPO Web** | [Acessar a ferramenta diretamente pelo navegador](https://miguelreisb.github.io/Gerador-FPO-SIASUS/) |
-| **Gerador FPO Windows** | [Baixar executável do programa](https://XXX/) |
+| **Gerador FPO Windows / Linux** | [Baixar executável do programa](https://github.com/MiguelReisB/Gerador-FPO-SIASUS/releases) |
 | **Tutorial de utilização** | [Consultar intruções de uso](https://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/instructions.html) |
 | **Política de Privacidade** | [Consultar a política de privacidade](https://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/privacy-policy.html) |
 
@@ -45,27 +43,53 @@ O Gerador FPO automatiza a organização e a formatação das informações de p
 
 Para instruções detalhadas, consulte o [Tutorial de Utilização](http://miguelreisb.github.io/Gerador-FPO-SIASUS/pages/instructions.html).
 
-## Download e instalação (Windows)
+---
 
-O Gerador FPO também está disponível em uma versão executável para Windows (`.exe`), permitindo utilizar a ferramenta sem precisar instalar Python ou configurar um ambiente de desenvolvimento.
+### Download e instalação (Windows)
 
-### Como baixar
+O Gerador FPO possui uma versão executável para Windows (`.exe`), permitindo utilizar a ferramenta sem precisar instalar Python ou configurar um ambiente de desenvolvimento, executando com apenas dos cliques sobre a aplicação.
 
-1. Acesse a página de [Releases do Gerador FPO](XXX).
+#### Como baixar
+
+1. Acesse a página de [Releases do Gerador FPO](https://github.com/MiguelReisB/Gerador-FPO-SIASUS/releases).
 2. Localize a versão mais recente disponibilizada.
-3. Na seção **Assets**, procure pelo arquivo `GeradorFPO.exe`.
+3. Na seção **Assets**, procure pelo arquivo `GeradorFPOWindows.exe`.
 4. Clique no arquivo para iniciar o download.
-5. Aguarde a conclusão e localize o executável na pasta de downloads do computador.
+5. Aguarde a conclusão e localize o executável na pasta de de destino do download do computador.
 
-### Como executar
+#### Como executar
 
-1. Localize o arquivo `GeradorFPO.exe`.
+1. Localize o arquivo `GeradorFPOWindows.exe`.
 2. Dê dois cliques sobre ele para iniciar o programa.
      1. Caso o Windows exiba um aviso de segurança, verifique se o arquivo foi baixado da página oficial de Releases do projeto antes de decidir se deseja executá-lo.
 4. Após a abertura, utilize a interface para selecionar os relatórios BPAI ou BPAC, informar a competência e configurar o fator de ajuste.
 5. Gere e salve o arquivo FPO conforme as instruções apresentadas na ferramenta.
 
+---
+
+### Download e instalação (Linux)
+
+O Gerador FPO também possui uma versão executável para distribuições Linux, atendendo aos mais variados casos e possíveis situações dos gestores / funcionários da saúde.
+
+#### Como baixar
+
+1. Acesse a página de [Releases do Gerador FPO](https://github.com/MiguelReisB/Gerador-FPO-SIASUS/releases).
+2. Localize a versão mais recente disponibilizada.
+3. Na seção **Assets**, procure pelo arquivo `GeradorFPOLinux.exe`.
+4. Clique no arquivo para iniciar o download.
+5. Aguarde a conclusão e localize o executável na pasta de de destino do download do computador.
+
+#### Como executar
+
+1. Localize o arquivo `GeradorFPOWindows.exe`.
+2. Dê dois cliques sobre ele para iniciar o programa.
+     1. Caso ocorra um erro ao tentar abri-lo com dois cliques diretamente pelo ícone, na área de trabalho por exemplo, localize o programa pelo navegador de arquivos do sistema e clique duas vezes em cima dele. Se preferir, clique com botão direito sobre o ícone do programa e selecione a opção "Run as a program" (Executar como programa);
+4. Após a abertura, utilize a interface para selecionar os relatórios BPAI ou BPAC, informar a competência e configurar o fator de ajuste.
+5. Gere e salve o arquivo FPO conforme as instruções apresentadas na ferramenta.
+
 **Tudo local. Tudo seguro**
+
+---
 
 ## Processamento e privacidade
 
@@ -111,7 +135,7 @@ Após a importação, o usuário deve obrigatoriamente conferir os resultados e 
 - **GitHub Pages:** hospedagem da versão web.
 
 ## Licença
-MIT - [Ver licença](LICENSE)
+MIT - [Ver licença](LICENSE) | Use e abuse
 
 ---
 
