@@ -34,8 +34,9 @@ from main import (
 #Inicia a interface
 def iniciar_interface():
     janela = tk.Tk()
+    janela.eval('tk::PlaceWindow . center')
     janela.title("Gerador de Arquivos para Importação FPO - SIA/SUS")
-    janela.geometry("620x680")
+    janela.geometry("650x800")
     janela.minsize(350, 630)
     fator_ajuste = tk.StringVar(value="100")
 
