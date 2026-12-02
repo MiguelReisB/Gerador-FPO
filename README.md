@@ -248,15 +248,18 @@ Após a importação, o usuário deve obrigatoriamente conferir os resultados e 
 ## 9. Contribuindo
 *Encontrou um bug ou tem algo que gostaria de ser implementado / ver na aplicação?*
 - Sinta-se à vontade para abrir uma [issue / tarefa](https://github.com/MiguelReisB/Gerador-FPO-SIASUS/issues), descrevendo a funcionalidade ou bug encontrado;
-- Se possuir uma conta no [GitHub](https://github.com/signup) e [git](https://git-scm.com/) instalado na máquina, você tem total liberdade para:
+- Se possuir uma conta no [GitHub](https://github.com/signup) e [Git](https://git-scm.com/) instalado na máquina, você tem total liberdade para:
   - "Garfar" (dar um ['fork'](https://github.com/MiguelReisB/Gerador-FPO-SIASUS/fork)) do repositório;
   - Clonar o repositório que você "Garfou" pelo terminal do PC com `git clone https://github.com/seu-usuario/Gerador-FPO-SIASUS.git`, e então `cd Gerador-FPO-SIASUS`;
   - Ligar o repositório clonado na sua máquina ao seu repositório garfado nesse mesmo terminal com `git remote add origin https://github.com/seu-usuario/Gerador-FPO-SIASUS.git`;
   - Implementar sua nova funcionalidade / correção na sua própria máquina;
   - Fazer o fluxo `git add *`, `git commit -m "Sua mensagem de commit aqui"`, `git push origin main`;
   - E no repositório garfado no GitHub, clicar em "Contribuir / Contribute" e criar uma Pull Request com sua nova implementação / correção.
+- Se não possuir nem tiver interesse em criar uma conta no GitHub nem Git instalado na sua máquina, uma outra opção e forma de ajudar a melhorar esse projeto é enviando um [e-mail](mailto:miguelriboreis@gmail.com) ou [mensagem pelo WhatsApp](https://wa.me/5537999343449) diretamente para mim, descrevendo sua ideia, sugestão, o que for.
 
 A análise do que foi alterado será feita o mais rápido possível.
+
+Toda e qualquer ajuda / sugestão / crítica é mais do que bem-vinda!
 
 ## 10. Licença
 MIT | [Ver licença](LICENSE)
