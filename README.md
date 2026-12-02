@@ -26,7 +26,8 @@ O Gerador FPO automatiza a organização e a formatação das informações de p
 6. [Fator de ajuste](#6-finalidade-do-fator-de-ajuste)
 7. [Responsabilidade e vínculo](#7-aviso-de-responsabilidade-e-isenção-de-vínculo-oficial)
 8. [Tecnologias utilizadas](#8-tecnologias-utilizadas)
-9. [Licença](#9-licença)
+9. [Contribuindo](#9-contribuindo)
+10. [Licença](#10-licença)
 
 ## 1. Acesso rápido
 
@@ -244,7 +245,20 @@ Após a importação, o usuário deve obrigatoriamente conferir os resultados e 
 - **HTML5 e CSS3:** estrutura e apresentação da interface.
 - **GitHub Pages:** hospedagem da versão web.
 
-## 9. Licença
+## 9. Contribuindo
+*Encontrou um bug ou tem algo que gostaria de ser implementado / ver na aplicação?*
+- Sinta-se à vontade para abrir uma [issue / tarefa](https://github.com/MiguelReisB/Gerador-FPO-SIASUS/issues), descrevendo a funcionalidade ou bug encontrado;
+- Se possuir uma conta no [GitHub](https://github.com/signup) e [git](https://git-scm.com/) instalado na máquina, você tem total liberdade para:
+  - "Garfar" (dar um ['fork'](https://github.com/MiguelReisB/Gerador-FPO-SIASUS/fork)) do repositório;
+  - Clonar o repositório que você "Garfou" pelo terminal do PC com `git clone https://github.com/seu-usuario/Gerador-FPO-SIASUS.git`, e então `cd Gerador-FPO-SIASUS`;
+  - Ligar o repositório clonado na sua máquina ao seu repositório garfado nesse mesmo terminal com `git remote add origin https://github.com/seu-usuario/Gerador-FPO-SIASUS.git`;
+  - Implementar sua nova funcionalidade / correção na sua própria máquina;
+  - Fazer o fluxo `git add *`, `git commit -m "Sua mensagem de commit aqui"`, `git push origin main`;
+  - E no repositório garfado no GitHub, clicar em "Contribuir / Contribute" e criar uma Pull Request com sua nova implementação / correção.
+
+A análise do que foi alterado será feita o mais rápido possível.
+
+## 10. Licença
 MIT | [Ver licença](LICENSE)
 
 ---
