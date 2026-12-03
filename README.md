@@ -103,7 +103,8 @@ O Gerador FPO também possui uma versão executável para distribuições Linux,
 
 1. Localize o arquivo `GeradorFPOWindows.exe`.
 2. Dê dois cliques sobre ele para iniciar o programa.
-     1. Caso ocorra um erro ao tentar abri-lo com dois cliques diretamente pelo ícone, na área de trabalho por exemplo, localize o programa pelo navegador de arquivos do sistema e clique duas vezes em cima dele. Se preferir, clique com botão direito sobre o ícone do programa e selecione a opção "Run as a program" (Executar como programa);
+     1. Caso ocorra um erro ao tentar abri-lo com dois cliques diretamente pelo ícone, na área de trabalho por exemplo, localize o programa pelo navegador de arquivos do sistema e clique duas vezes em cima dele. Se preferir, clique com botão direito sobre o ícone do programa na área de trabalho, clique em `properties` (propriedades) e ative a opção `Executable as Program` (Executável como programa);
+     2. Em seguida, feche a janela de propriedades e clique novamente sobre o ícone com botão direito e depois em "Run as a program" (Executar como programa);
 4. Após a abertura, utilize a interface para selecionar os relatórios BPAI ou BPAC, informar a competência e configurar o fator de ajuste.
 5. Gere e salve o arquivo FPO conforme as instruções apresentadas na ferramenta.
 
