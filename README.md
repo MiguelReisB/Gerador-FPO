@@ -1,5 +1,6 @@
 <div align="center">
 <img src="web/assets/logoGeradorFPOAnimado.svg" alt="Logo Gerador FPO - SIA/SUS" width="800" height="auto">
+<img src="web/assets/previewGeradorFPO.webp">
 </div>
 
 <h1 align="center">Gerador FPO - SIA / SUS</h1>
